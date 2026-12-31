@@ -1,69 +1,69 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-18T08:00:39.873Z",
+  "checkedAt": "2026-12-31T07:33:54.646Z",
   "counts": {
     "animevostRows": 3602,
-    "libertyRows": 1945,
-    "identityCandidates": 4472,
-    "pending": 221,
+    "libertyRows": 1825,
+    "identityCandidates": 4427,
+    "pending": 226,
     "selected": 5,
-    "review": 1075
+    "review": 1000
   },
   "basis": {
     "original-title": 2465,
     "english-title": 35,
     "alias": 131,
     "russian-title": 312,
-    "shikimori.id": 1528,
+    "shikimori.id": 1483,
     "url-slug": 1
   },
   "publishedCandidates": [],
   "withdrawals": [
     {
       "provider": "aniliberty",
-      "id": 33003,
-      "releaseId": 3060,
+      "id": 52830,
+      "releaseId": 9411,
       "reason": "confirmed-404",
-      "checkedAt": "2026-11-18T07:56:59.753Z"
+      "checkedAt": "2026-12-31T07:25:31.133Z"
     }
   ],
   "videoResults": [
     {
       "provider": "aniliberty",
-      "id": 40454,
-      "releaseId": 8776,
+      "id": 34658,
+      "releaseId": 5672,
       "passed": false,
       "episodes": [],
       "reason": "expect(received).toBeGreaterThan(expected)"
     },
     {
       "provider": "aniliberty",
-      "id": 41899,
-      "releaseId": 8878,
+      "id": 25537,
+      "releaseId": 7709,
       "passed": false,
       "episodes": [],
       "reason": "expect(received).toBeGreaterThan(expected)"
     },
     {
       "provider": "aniliberty",
-      "id": 44037,
-      "releaseId": 9011,
+      "id": 39701,
+      "releaseId": 8500,
       "passed": false,
       "episodes": [],
       "reason": "expect(received).toBeGreaterThan(expected)"
     },
     {
       "provider": "aniliberty",
-      "id": 550,
-      "releaseId": 9202,
+      "id": 14719,
+      "releaseId": 8586,
       "passed": false,
       "episodes": [],
       "reason": "expect(received).toBeGreaterThan(expected)"
     },
     {
       "provider": "aniliberty",
-      "id": 47164,
-      "releaseId": 9211,
+      "id": 40496,
+      "releaseId": 8659,
       "passed": false,
       "episodes": [],
       "reason": "expect(received).toBeGreaterThan(expected)"
